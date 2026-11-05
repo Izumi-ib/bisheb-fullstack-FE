@@ -125,6 +125,7 @@ Typography: IBM Plex Sans for UI, IBM Plex Mono for times, counts and durations.
 ## Process
 
 - Jira project key: `BI`. Every PR title must reference a ticket key (commit messages referencing it are optional, not required).
+- Every Jira ticket title starts with `[FE]` (this repo) or `[BE]` (the backend repo), so the backlog is scannable by repo at a glance.
 - Branch: `BI-123-short-description`
 - Commits: Conventional Commits, e.g. `feat(tasks): add quick add form`; include `[BI-123]` if convenient, not mandatory.
 - PR title: `BI-123: Short description`. PR description: what, why, how to test, screenshots for UI changes.
