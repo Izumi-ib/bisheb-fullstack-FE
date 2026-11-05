@@ -124,9 +124,10 @@ Typography: IBM Plex Sans for UI, IBM Plex Mono for times, counts and durations.
 
 ## Process
 
-- Jira project key: `BI`. Every branch, PR title and commit references a ticket.
+- Jira project key: `BI`. Every PR title must reference a ticket key (commit messages referencing it are optional, not required).
 - Branch: `BI-123-short-description`
-- Commits: Conventional Commits with the key, e.g. `feat(tasks): add quick add form [BI-123]`
+- Commits: Conventional Commits, e.g. `feat(tasks): add quick add form`; include `[BI-123]` if convenient, not mandatory.
 - PR title: `BI-123: Short description`. PR description: what, why, how to test, screenshots for UI changes.
-- Any significant decision (library choice, structure change, deferring something) gets an ADR in `docs/adr/NNNN-title.md` with: Context, Options, Decision, Consequences.
+- **Do not start non-trivial work without an existing ticket covering it.** Create the `BI-` ticket first if one doesn't exist yet.
+- ADRs (`docs/adr/NNNN-title.md`: Context, Options, Decision, Consequences) are **optional here for now** — `be` is the priority repo and requires them for every significant decision (see its `CLAUDE.md`). Write one here too if a frontend decision is genuinely worth preserving, but it's not required while focus is on `be`.
 - Do not add AI attribution (`Co-Authored-By: Claude`, "Generated with Claude Code", etc.) to commits or PRs. The university's AI-disclosure policy has been confirmed and does not require it.
