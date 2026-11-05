@@ -1,0 +1,172 @@
+{
+  "$description": "Design tokens for the Planner frontend (v1, light theme only). Map these to Tailwind v4 @theme variables in src/styles/theme.css. Components must use tokens, never raw values.",
+
+  "color": {
+    "bg": {
+      "app": "#F6F6F3",
+      "surface": "#FFFFFF",
+      "input": "#FAFAF8",
+      "navHover": "#EAEAE5",
+      "navActive": "#E6E6E0",
+      "segmented": "#E8E8E2",
+      "ghostHover": "#EDEDE8",
+      "todayColumn": "#F4F7FE"
+    },
+    "border": {
+      "default": "#E2E2DC",
+      "subtle": "#EEEEE9",
+      "card": "#ECECE7",
+      "control": "#DCDCD6"
+    },
+    "text": {
+      "primary": "#1C1C1A",
+      "secondary": "#3D3D38",
+      "muted": "#55554F",
+      "subtle": "#6B6B65",
+      "onAccent": "#FFFFFF"
+    },
+    "accent": {
+      "default": "#1F4FC9",
+      "hover": "#173C99"
+    },
+    "inverse": {
+      "bg": "#1C1C1A",
+      "text": "#FFFFFF"
+    },
+    "priority": {
+      "high": "#9A3F00"
+    },
+    "project": {
+      "$description": "Preset project colors users can pick. Shown as 10x10 squares (radius 3) in the sidebar and 8x8 in task meta.",
+      "orange": "#C25A0A",
+      "blue": "#1F4FC9",
+      "green": "#2E7D5B",
+      "gray": "#6B6B65"
+    },
+    "block": {
+      "$description": "Calendar blocks. Events are solid. Task time blocks have a dashed border.",
+      "eventBlue": { "bg": "#E4EBFB", "text": "#12307A" },
+      "eventGreen": { "bg": "#E2F1E9", "text": "#174A33" },
+      "eventGray": { "bg": "#ECECE7", "text": "#2E2E2A" },
+      "task": { "bg": "#FCEEE3", "text": "#6B2F02", "border": "#C25A0A", "borderStyle": "dashed" }
+    },
+    "calendarGridLine": "#EEEEE9"
+  },
+
+  "font": {
+    "family": {
+      "sans": "'IBM Plex Sans', system-ui, sans-serif",
+      "mono": "'IBM Plex Mono', ui-monospace, monospace"
+    },
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+    "weight": { "regular": 400, "medium": 500, "semibold": 600 }
+  },
+
+  "text": {
+    "$description": "Type scale. size/lineHeight in px unless noted.",
+    "h1": { "size": 24, "weight": 600, "letterSpacing": "-0.015em" },
+    "logo": { "size": 17, "weight": 600, "letterSpacing": "-0.01em" },
+    "dayNumber": { "size": 18, "weight": 600 },
+    "h2": { "size": 16, "weight": 600 },
+    "body": { "size": 14, "weight": 400 },
+    "bodyStrong": { "size": 14, "weight": 500, "lineHeight": 1.35 },
+    "small": { "size": 13, "weight": 400, "lineHeight": 1.5 },
+    "caption": { "size": 12, "weight": 400 },
+    "sectionLabel": { "size": 12, "weight": 600, "textTransform": "uppercase", "letterSpacing": "0.06em" },
+    "blockTitle": { "size": 12, "weight": 600, "lineHeight": 1.3 },
+    "monoMeta": { "family": "mono", "size": 11 },
+    "monoCount": { "family": "mono", "size": 12 }
+  },
+
+  "radius": {
+    "xs": 3,
+    "sm": 8,
+    "md": 10,
+    "lg": 12,
+    "xl": 14
+  },
+
+  "space": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 28, 32],
+
+  "shadow": {
+    "segmentedActive": "0 1px 2px rgba(0, 0, 0, 0.08)"
+  },
+
+  "size": {
+    "touchTarget": 44,
+    "segmentedItemHeight": 38,
+    "sidebarWidth": 220,
+    "sidePanelWidth": 280,
+    "checkbox": 18,
+    "iconNav": 18,
+    "iconButton": 16,
+    "logoMark": 28,
+    "calendar": {
+      "headerHeight": 56,
+      "timeGutterWidth": 56,
+      "slotHeight": 30,
+      "slotMinutes": 30,
+      "hourHeight": 60,
+      "minColumnsWidth": 720,
+      "nowLineHeight": 2
+    }
+  },
+
+  "breakpoint": {
+    "$description": "Below this width the sidebar stacks above content and the Unscheduled panel goes below the calendar.",
+    "stack": 1024
+  },
+
+  "component": {
+    "buttonPrimary": {
+      "height": "size.touchTarget", "paddingX": 18, "radius": "radius.md",
+      "bg": "color.accent.default", "bgHover": "color.accent.hover", "text": "color.text.onAccent",
+      "font": "text.body", "weight": 600, "iconGap": 8
+    },
+    "buttonSecondary": {
+      "height": "size.touchTarget", "paddingX": 16, "radius": "radius.md",
+      "bg": "color.bg.surface", "bgHover": "color.bg.ghostHover", "border": "color.border.control",
+      "text": "color.text.primary", "weight": 500
+    },
+    "iconButton": {
+      "size": "size.touchTarget", "radius": "radius.md",
+      "bg": "color.bg.surface", "bgHover": "color.bg.ghostHover", "border": "color.border.control",
+      "requires": "aria-label"
+    },
+    "segmentedControl": {
+      "padding": 3, "radius": "radius.lg", "bg": "color.bg.segmented",
+      "item": { "height": "size.segmentedItemHeight", "paddingX": 14, "radius": 9, "text": "color.text.secondary" },
+      "itemActive": { "bg": "color.bg.surface", "text": "color.text.primary", "weight": 600, "shadow": "shadow.segmentedActive" },
+      "a11y": "role=group with aria-label, items use aria-pressed"
+    },
+    "navItem": {
+      "padding": "10px 8px", "radius": "radius.sm", "gap": 10, "font": "text.body",
+      "bgHover": "color.bg.navHover",
+      "active": { "bg": "color.bg.navActive", "weight": 600, "a11y": "aria-current=page" }
+    },
+    "panel": {
+      "bg": "color.bg.surface", "border": "color.border.default", "radius": "radius.xl", "padding": 18, "gap": 14
+    },
+    "taskCard": {
+      "padding": 12, "radius": "radius.md", "border": "color.border.card", "gap": 10,
+      "title": "text.bodyStrong", "meta": "text.caption", "metaColor": "color.text.muted",
+      "checkboxAccent": "color.accent.default"
+    },
+    "input": {
+      "height": "size.touchTarget", "paddingX": 12, "radius": "radius.md",
+      "bg": "color.bg.input", "border": "color.border.control", "font": "text.body"
+    },
+    "calendarBlock": {
+      "margin": "2px 4px", "padding": "6px 8px", "radius": "radius.sm", "gap": 2,
+      "title": "text.blockTitle", "meta": "text.monoMeta",
+      "element": "button (opens details)"
+    },
+    "calendarDayHeader": {
+      "padding": "10px 10px 0", "weekday": "text.caption", "weekdayColor": "color.text.muted", "day": "text.dayNumber",
+      "today": { "color": "color.accent.default", "label": "Sun · Today" }
+    },
+    "focusRing": {
+      "width": 2, "offset": 2, "color": "color.accent.default", "trigger": "focus-visible"
+    }
+  }
+}

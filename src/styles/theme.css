@@ -1,0 +1,190 @@
+@import 'tailwindcss';
+
+@theme {
+  /* color.bg */
+  --color-bg-app: #f6f6f3;
+  --color-bg-surface: #ffffff;
+  --color-bg-input: #fafaf8;
+  --color-bg-nav-hover: #eaeae5;
+  --color-bg-nav-active: #e6e6e0;
+  --color-bg-segmented: #e8e8e2;
+  --color-bg-ghost-hover: #edede8;
+  --color-bg-today-column: #f4f7fe;
+
+  /* color.border */
+  --color-border-default: #e2e2dc;
+  --color-border-subtle: #eeeee9;
+  --color-border-card: #ececE7;
+  --color-border-control: #dcdcd6;
+
+  /* color.text */
+  --color-text-primary: #1c1c1a;
+  --color-text-secondary: #3d3d38;
+  --color-text-muted: #55554f;
+  --color-text-subtle: #6b6b65;
+  --color-text-on-accent: #ffffff;
+
+  /* color.accent */
+  --color-accent-default: #1f4fc9;
+  --color-accent-hover: #173c99;
+
+  /* color.inverse */
+  --color-inverse-bg: #1c1c1a;
+  --color-inverse-text: #ffffff;
+
+  /* color.priority */
+  --color-priority-high: #9a3f00;
+
+  /* color.project */
+  --color-project-orange: #c25a0a;
+  --color-project-blue: #1f4fc9;
+  --color-project-green: #2e7d5b;
+  --color-project-gray: #6b6b65;
+
+  /* color.block */
+  --color-block-event-blue-bg: #e4ebfb;
+  --color-block-event-blue-text: #12307a;
+  --color-block-event-green-bg: #e2f1e9;
+  --color-block-event-green-text: #174a33;
+  --color-block-event-gray-bg: #ececE7;
+  --color-block-event-gray-text: #2e2e2a;
+  --color-block-task-bg: #fceee3;
+  --color-block-task-text: #6b2f02;
+  --color-block-task-border: #c25a0a;
+
+  --color-calendar-grid-line: #eeeee9;
+
+  /* font */
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* radius */
+  --radius-xs: 3px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+
+  /* spacing scale (design-tokens.json "space" array, indexed 0-12) */
+  --spacing-0-5: 2px;
+  --spacing-1: 4px;
+  --spacing-1-5: 6px;
+  --spacing-2: 8px;
+  --spacing-2-5: 10px;
+  --spacing-3: 12px;
+  --spacing-3-5: 14px;
+  --spacing-4: 16px;
+  --spacing-4-5: 18px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-7: 28px;
+  --spacing-8: 32px;
+
+  /* size (consumed via the @utility rules below — "size" isn't a Tailwind v4 theme namespace) */
+  --size-touch-target: 44px;
+  --size-segmented-item-height: 38px;
+  --size-sidebar-width: 220px;
+  --size-side-panel-width: 280px;
+  --size-checkbox: 18px;
+  --size-icon-nav: 18px;
+  --size-icon-button: 16px;
+  --size-logo-mark: 28px;
+  --size-calendar-header-height: 56px;
+  --size-calendar-time-gutter-width: 56px;
+  --size-calendar-due-row-height: 32px;
+  --size-calendar-slot-height: 30px;
+  --size-calendar-hour-height: 60px;
+  --size-calendar-min-columns-width: 720px;
+  --size-calendar-now-line-height: 2px;
+
+  /* text (font-size namespace is --text-*, paired with --text-*--line-height) */
+  --text-h1: 24px;
+  --text-logo: 17px;
+  --text-day-number: 18px;
+  --text-h2: 16px;
+  --text-body: 14px;
+  --text-body-strong: 14px;
+  --text-body-strong--line-height: 1.35;
+  --text-small: 13px;
+  --text-small--line-height: 1.5;
+  --text-caption: 12px;
+  --text-section-label: 12px;
+  --text-block-title: 12px;
+  --text-block-title--line-height: 1.3;
+  --text-mono-meta: 11px;
+  --text-mono-count: 12px;
+
+  /* letter-spacing (--tracking-*) */
+  --tracking-h1: -0.015em;
+  --tracking-logo: -0.01em;
+  --tracking-section-label: 0.06em;
+}
+
+@utility h-touch-target {
+  height: var(--size-touch-target);
+}
+@utility w-touch-target {
+  width: var(--size-touch-target);
+}
+@utility h-segmented-item {
+  height: var(--size-segmented-item-height);
+}
+@utility w-sidebar {
+  width: var(--size-sidebar-width);
+}
+@utility w-side-panel {
+  width: var(--size-side-panel-width);
+}
+@utility h-checkbox {
+  height: var(--size-checkbox);
+}
+@utility w-checkbox {
+  width: var(--size-checkbox);
+}
+@utility h-icon-nav {
+  height: var(--size-icon-nav);
+}
+@utility w-icon-nav {
+  width: var(--size-icon-nav);
+}
+@utility h-icon-button {
+  height: var(--size-icon-button);
+}
+@utility w-icon-button {
+  width: var(--size-icon-button);
+}
+@utility h-logo-mark {
+  height: var(--size-logo-mark);
+}
+@utility w-logo-mark {
+  width: var(--size-logo-mark);
+}
+@utility h-calendar-header {
+  height: var(--size-calendar-header-height);
+}
+@utility w-calendar-time-gutter {
+  width: var(--size-calendar-time-gutter-width);
+}
+@utility h-calendar-slot {
+  height: var(--size-calendar-slot-height);
+}
+@utility h-calendar-hour {
+  height: var(--size-calendar-hour-height);
+}
+@utility min-w-calendar-columns {
+  min-width: var(--size-calendar-min-columns-width);
+}
+@utility h-calendar-now-line {
+  height: var(--size-calendar-now-line-height);
+}
+
+body {
+  background-color: var(--color-bg-app);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-default);
+  outline-offset: 2px;
+}

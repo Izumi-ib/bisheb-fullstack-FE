@@ -1,0 +1,148 @@
+{
+  "app": {
+    "name": "Planner"
+  },
+  "nav": {
+    "main": "Main",
+    "inbox": "Inbox",
+    "today": "Today",
+    "week": "Week",
+    "month": "Month",
+    "admin": "Admin"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Sign in",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "noAccount": "No account?",
+      "signUpLink": "Sign up"
+    },
+    "signUp": {
+      "title": "Create your account",
+      "fullName": "Full name",
+      "email": "Email",
+      "password": "Password",
+      "passwordHint": "At least 8 characters.",
+      "submit": "Create account",
+      "submitting": "Creating account…",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign in"
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password.",
+      "signUpFailed": "Could not sign up.",
+      "signOutFailed": "Could not sign out.",
+      "loadUserFailed": "Could not load the current user."
+    }
+  },
+  "sidebar": {
+    "signOut": "Sign out",
+    "signingOut": "Signing out…"
+  },
+  "projects": {
+    "heading": "Projects",
+    "addProject": "Add project",
+    "cancelAddProject": "Cancel adding project",
+    "nameLabel": "Project name",
+    "namePlaceholder": "Project name",
+    "empty": "No projects yet."
+  },
+  "projectPicker": {
+    "label": "Project",
+    "noProject": "No project"
+  },
+  "calendar": {
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "previousDay": "Previous day",
+    "nextDay": "Next day",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "today": "Today",
+    "viewLabel": "Calendar view",
+    "day": "Day",
+    "week": "Week",
+    "month": "Month",
+    "newTask": "New task",
+    "weekCalendarLabel": "Week calendar",
+    "dayCalendarLabel": "Day calendar",
+    "monthCalendarLabel": "Month calendar",
+    "currentTime": "Current time {{time}}",
+    "moreItems_one": "+{{count}} more",
+    "moreItems_other": "+{{count}} more"
+  },
+  "today": {
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} items",
+    "schedule": {
+      "heading": "Today's schedule",
+      "empty": "Nothing scheduled yet."
+    },
+    "overdue": {
+      "heading": "Overdue",
+      "rescheduleAll": "Reschedule all to today",
+      "wasDue": "Was due {{date}}"
+    },
+    "dueToday": {
+      "heading": "Due today, unscheduled",
+      "hint": "No time block yet — schedule one or leave it for whenever there's room."
+    }
+  },
+  "task": {
+    "scheduleAction": "Schedule…",
+    "addToSchedule": "Add to schedule",
+    "cancel": "Cancel",
+    "timeLabel": "Time",
+    "estimated": "Est. {{minutes}}m",
+    "priorityHigh": "High",
+    "due": "Due {{date}}",
+    "taskDuration": "Task · {{duration}}"
+  },
+  "unscheduled": {
+    "heading": "Unscheduled",
+    "count_one": "{{count}} task",
+    "count_other": "{{count}} tasks",
+    "hint": "Drag a task onto the calendar to block time for it, or set a date and time below.",
+    "addLabel": "Add a task",
+    "addPlaceholder": "Add a task",
+    "addButton": "Add task",
+    "scheduleDateLabel": "Schedule date (optional)",
+    "scheduleTimeLabel": "Schedule time (optional)",
+    "loadError": "Couldn't load tasks. Is the API running?",
+    "addError": "Couldn't add the task. Is the API running?"
+  },
+  "todayQuickAdd": {
+    "placeholder": "Add a task for today",
+    "label": "Add a task for today"
+  },
+  "admin": {
+    "title": "Metrics",
+    "subtitle": "Rolling 24-hour window — bot and real traffic alike.",
+    "loading": "Loading metrics…",
+    "loadError": "Couldn't load metrics. Sign out and back in, or check the API is running.",
+    "metrics": {
+      "SignUp": "Sign-ups",
+      "SignUpFailed": "Sign-up failures",
+      "LoginSucceeded": "Logins",
+      "LoginFailed": "Login failures",
+      "TaskCreated": "Tasks created",
+      "TaskCompleted": "Tasks completed",
+      "TaskScheduled": "Time blocks scheduled",
+      "ProjectCreated": "Projects created",
+      "EventCreated": "Events created"
+    },
+    "funnel": {
+      "heading": "Activation funnel",
+      "signedUp": "Signed up",
+      "createdFirstTask": "Created a first task",
+      "scheduledFirstTimeBlock": "Scheduled a first time block"
+    },
+    "timeseries": {
+      "heading": "Events per hour",
+      "empty": "No events in the last 24 hours."
+    }
+  }
+}
